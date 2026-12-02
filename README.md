@@ -21,7 +21,7 @@ Run the tests with `python -m pytest`.
 ## What's inside
 
 ```
-db/schema.sql            15 tables + 3 PII-free views, all constraints and indexes
+db/schema.sql            18 tables + 3 PII-free views, all constraints and indexes
 db/reference_data.sql    blood types, donation intervals, deferral rules, roles (editable)
 bdc/queries.py           eligibility engine + KPI queries (all PII-free)
 bdc/security.py          PBKDF2 auth, role checks, PII access logging, erasure
